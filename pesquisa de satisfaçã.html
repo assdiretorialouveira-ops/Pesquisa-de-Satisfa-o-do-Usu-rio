@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa de Satisfação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f9fafb;
+            font-family: 'Montserrat', sans-serif; /* Aplicando a fonte Montserrat */
+        }
+    </style>
+</head>
+<body>
+    <div class="container mx-auto p-6">
+        <h1 class="text-3xl font-bold text-center mb-6">Pesquisa de Satisfação do Usuário</h1>
+        
+        <form id="survey-form" class="bg-white p-6 rounded-lg shadow-md">
+            <div class="mb-4">
+                <label for="name" class="block text-gray-700">Nome/Iniciais:</label>
+                <input type="text" id="name" name="name" class="mt-1 block w-full border border-gray-300 rounded-md p-2" required>
+            </div>
+
+            <div class="mb-4">
+                <label class="block text-gray-700">1 - Como você avalia o atendimento da equipe da recepção/controlador de acesso?</label>
+                <select name="reception_rating" class="mt-1 block w-full border border-gray-300 rounded-md p-2" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label class="block text-gray-700">2 - Como você avalia o atendimento da equipe médica e seus procedimentos?</label>
+                <select name="medical_rating" class="mt-1 block w-full border border-gray-300 rounded-md p-2" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label class="block text-gray-700">3 - Como você avalia o atendimento da equipe de enfermagem e seus procedimentos?</label>
+                <select name="nursing_rating" class="mt-1 block w-full border border-gray-300 rounded-md p-2" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label class="block text-gray-700">4 - Quanto você recomendaria nosso serviço para uma colega, parente ou amigo?</label>
+                <select name="recommendation" class="mt-1 block w-full border border-gray-300 rounded-md p-2" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label for="suggestion" class="block text-gray-700">Deixe sua sugestão ou reclamação:</label>
+                <textarea id="suggestion" name="suggestion" rows="4" class="mt-1 block w-full border border-gray-300 rounded-md p-2"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-blue-600 text-white font-bold py-2 rounded hover:bg-blue-700">Enviar</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('survey-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Pesquisa enviada com sucesso! Obrigado pelo seu feedback.');
+            this.reset(); // Limpa o formulário após o envio
+        });
+    </script>
+</body>
+</html>
